@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Siri V | Contact</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="index.html">SV</a>
+            </div>
+            <div class="nav-menu">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="resume.html" class="nav-link">Resume</a>
+                <a href="bio.html" class="nav-link">Bio-data</a>
+                <a href="contact.html" class="nav-link active">Contact</a>
+            </div>
+            <div class="nav-toggle">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Contact Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1 class="page-title animate-fade-up">Get In Touch</h1>
+            <p class="page-subtitle animate-fade-up delay-1">Let's connect and discuss opportunities</p>
+        </div>
+    </section>
+
+    <!-- Contact Content -->
+    <section class="contact-page">
+        <div class="container">
+            <div class="contact-grid">
+                <!-- Contact Information -->
+                <div class="contact-info-sidebar">
+                    <h2 class="contact-sidebar-title animate-slide-left">Contact Information</h2>
+                    
+                    <div class="contact-method animate-slide-left delay-1">
+                        <div class="contact-method-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="contact-method-content">
+                            <h3>Email</h3>
+                            <p>1JS23CS164@jssateb.ac.in</p>
+                            <span>Primary academic email</span>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-method animate-slide-left delay-2">
+                        <div class="contact-method-icon">
+                            <i class="fas fa-university"></i>
+                        </div>
+                        <div class="contact-method-content">
+                            <h3>College</h3>
+                            <p>JSS Academy of Technical Education</p>
+                            <span>Bangalore, Karnataka</span>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-method animate-slide-left delay-3">
+                        <div class="contact-method-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="contact-method-content">
+                            <h3>Location</h3>
+                            <p>Bangalore, Karnataka</p>
+                            <span>Available for internships and projects</span>
+                        </div>
+                    </div>
+                    
+                    
+                </div>
+                
+                <!-- Contact Form -->
+                <div class="contact-form-container">
+                    <h2 class="contact-form-title animate-slide-right">Send a Message</h2>
+                    <p class="contact-form-subtitle animate-slide-right delay-1">Fill out the form below and I'll get back to you as soon as possible.</p>
+                    
+                    <form class="contact-form animate-slide-right delay-2" id="contactForm">
+                        <div class="form-group">
+                            <label for="name">Full Name *</label>
+                            <input type="text" id="name" name="name" required>
+                            <div class="form-feedback"></div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email">Email Address *</label>
+                            <input type="email" id="email" name="email" required>
+                            <div class="form-feedback"></div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="subject">Subject *</label>
+                            <input type="text" id="subject" name="subject" required>
+                            <div class="form-feedback"></div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message">Message *</label>
+                            <textarea id="message" name="message" rows="6" required></textarea>
+                            <div class="form-feedback"></div>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary btn-full">
+                            <span class="btn-text">Send Message</span>
+                            <div class="btn-loading">
+                                <i class="fas fa-spinner fa-spin"></i>
+                            </div>
+                        </button>
+                        
+                        <div class="form-success" id="formSuccess">
+                            <i class="fas fa-check-circle"></i>
+                            <p>Thank you! Your message has been sent successfully.</p>
+                        </div>
+                    </form>
+                </div>
+            </div>
+            
+            <!-- FAQ Section -->
+            <div class="faq-section">
+                <h2 class="section-title animate-fade-up">Frequently Asked Questions</h2>
+                <div class="faq-grid">
+                    <div class="faq-item animate-slide-up">
+                        <div class="faq-question">
+                            <h3>What is your current academic status?</h3>
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p>I am currently in my 3rd year of B.E. in Computer Science at JSS Academy of Technical Education, Bangalore (VTU University).</p>
+                        </div>
+                    </div>
+                    
+                    <div class="faq-item animate-slide-up delay-1">
+                        <div class="faq-question">
+                            <h3>Are you available for internships?</h3>
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Yes, I am actively looking for internship opportunities in software development, web development, and related fields for the upcoming summer break.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="faq-item animate-slide-up delay-2">
+                        <div class="faq-question">
+                            <h3>What technologies are you currently learning?</h3>
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p>I'm currently enhancing my skills in React.js, Node.js, MongoDB, and exploring machine learning concepts alongside my academic curriculum.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="faq-item animate-slide-up delay-3">
+                        <div class="faq-question">
+                            <h3>What is your USN?</h3>
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p>My University Seat Number (USN) is 1JS23CS164 at Visvesvaraya Technological University (VTU).</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Siri V. All rights reserved. | USN: 1JS23CS164</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
